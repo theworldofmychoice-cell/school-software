@@ -1,0 +1,53 @@
+<html>
+    <body>
+        <script>
+            let textbox = document.createElement("input");
+
+textbox.type = "text";
+textbox.placeholder = "Enter your username";
+
+textbox.style.padding = "10px";
+textbox.style.fontSize = "18px";
+textbox.style.borderRadius = "10px";
+textbox.style.margin = "10px";
+
+document.body.appendChild(textbox);
+
+// password
+ let textbox2 = document.createElement("input");
+
+textbox2.type = "password";
+textbox2.placeholder = "Enter your password";
+
+textbox2.style.padding = "10px";
+textbox2.style.fontSize = "18px";
+textbox2.style.borderRadius = "10px";
+textbox2.style.margin = "10px";
+
+document.body.appendChild(textbox2);
+
+let btn = document.createElement("button");
+            btn.textContent = "enter";
+            btn.style.padding = "20px 30px";
+            btn.style.margin = "10px";
+            btn.style.fontSize = "18px";
+            btn.style.backgroundColor = "white";
+            btn.style.color = "black";
+            btn.style.border = "none";
+            btn.style.borderRadius = "10px";
+            btn.style.cursor = "pointer"; 
+            btn.onclick = function(){
+              localStorage.setItem("username", textbox.value);
+              localStorage.setItem("password", textbox2.value);
+               document.write("username: " + textbox.value + "<br>" + "password: " + textbox2.value + "<br>" + "your account has been created successfully"+"<br>"+
+"wait for some time to update cloud data");
+setTimeout(function() {window.open("class.html", "_blank");
+
+    
+
+}, 30000);
+            };
+            document.body.appendChild(btn);
+        </script>
+    </body>
+</html>
