@@ -1,6 +1,26 @@
 <html>
     <body>
         <script>
+            //settings icon//
+            let settingsBtn = document.createElement("button");
+
+settingsBtn.textContent = "⚙️";
+
+settingsBtn.style.position = "absolute";
+settingsBtn.style.top = "10px";
+settingsBtn.style.right = "10px";
+
+settingsBtn.style.padding = "10px";
+settingsBtn.style.fontSize = "20px";
+settingsBtn.style.backgroundColor = "white";
+settingsBtn.style.color = "black";
+settingsBtn.style.border = "none";
+settingsBtn.style.borderRadius = "10px";
+settingsBtn.style.cursor = "pointer";
+
+settingsBtn.onclick = function() {window.open("settings.html")};
+
+document.body.appendChild(settingsBtn);
             //class 6 
             let btn2 = document.createElement("button");
             btn2.textContent = "class 6";
